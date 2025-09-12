@@ -9,32 +9,37 @@
 </head>
 
 <body>
-  <div id="app">
-    <div class="container">
-      <h1 class="mt-4">List of Countries</h1>
+  <div class="container mb-5">
+    <h1 class="mt-4">List of Countries</h1>
 
-      <table class="table table-hover">
-        <thead>
-          <tr>
-            <th scope="col">Name</th>
-            <th scope="col">Region</th>
-            <th scope="col">Capital</th>
-            <th scope="col">Currency</th>
-            <th scope="col">📍</th>
-          </tr>
-        </thead>
-        <tbody class="table-group-divider">
-          <tr>
-            <td>United Kingdom</td>
-            <td>Europe</td>
-            <td>London</td>
-            <td>British pound £</td>
-            <td><a href="https://goo.gl/maps/FoDtc3UKMkFsXAjHA" target="_blank">Show on Map</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <table class="table table-hover">
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Region</th>
+          <th scope="col">Capital</th>
+          <th scope="col">Currency</th>
+          <th scope="col">📍</th>
+        </tr>
+      </thead>
+      <tbody class="table-group-divider js-countries-container"></tbody>
+    </table>
   </div>
+
+  <footer class="bg-secondary p-3 text-white text-center">
+    List of Countries
+  </footer>
+
+  <template id="country-item-template">
+    <tr>
+      <td class="js-country-name"></td>
+      <td class="js-country-region"></td>
+      <td class="js-country-capital"></td>
+      <td class="js-country-currency"></td>
+      <td><a href="" class="js-country-map" target="_blank">Show on Map</td>
+    </tr>
+  </template>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 
