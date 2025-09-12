@@ -34,3 +34,9 @@ export function renderItem(country) {
   const countriesContainer = document.querySelector('.js-countries-container');
   countriesContainer.appendChild(countryItem);
 }
+
+export function sort(countries) {
+  return countries.toSorted((a, b) => {
+    return a.name.common.localeCompare(b.name.common);
+  });
+}

@@ -1,9 +1,11 @@
 import './scss/main.scss'
 import 'bootstrap';
-import { getCountries, renderItem } from './countries.js';
+import { getCountries, renderItem, sort } from './countries.js';
 
 const countries = await getCountries('name', 'currencies', 'flag', 'capital', 'region', 'maps');
 
-for (let country of countries) {
+const countriesSorted = sort(countries);
+
+for (let country of countriesSorted) {
   renderItem(country);
 }
